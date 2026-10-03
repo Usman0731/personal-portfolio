@@ -1,0 +1,194 @@
+/* ---------- Base / Mobile First ---------- */
+
+:root {
+    --space-2: 8px;
+    --space-4: 16px;
+    --space-6: 24px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f8f9fa;
+    color: #222;
+}
+
+header {
+    background-color: #111827;
+    color: white;
+    padding: var(--space-4);
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    padding: 50px var(--space-4);
+}
+
+#hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--space-4);
+}
+
+#hero h1 {
+    font-size: 2.2rem;
+    line-height: 1.2;
+}
+
+#hero h2 {
+    font-size: 1.25rem;
+    color: #2563eb;
+}
+
+#hero a {
+    display: inline-block;
+    width: fit-content;
+    padding: 10px 18px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+#about h2,
+#projects h2,
+#contact h2 {
+    margin-bottom: var(--space-4);
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+}
+
+.project-card {
+    background-color: white;
+    padding: var(--space-6);
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.project-card h3 {
+    margin-bottom: var(--space-2);
+}
+
+.project-card p {
+    margin-bottom: var(--space-4);
+}
+
+.project-card a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: var(--space-6);
+    background-color: #111827;
+    color: white;
+}
+
+/* ---------- Final Polish ---------- */
+
+a,
+button {
+    transition: 0.2s ease;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+#hero a:hover,
+form button:hover {
+    opacity: 0.85;
+}
+
+.project-card {
+    transition: transform 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card a:hover {
+    text-decoration: underline;
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+/* ---------- Desktop / Tablet ---------- */
+
+@media (min-width: 768px) {
+
+    nav {
+        max-width: 1100px;
+        margin: 0 auto;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    main {
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+
+    #hero {
+        min-height: 80vh;
+    }
+
+    #hero h1 {
+        font-size: 3.5rem;
+    }
+
+    #hero h2 {
+        font-size: 1.6rem;
+    }
+
+    .projects-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #about p {
+        max-width: 750px;
+    }
+}
